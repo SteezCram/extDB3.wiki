@@ -102,7 +102,7 @@ Define output options
 Note: Only Returns values from last SQL line if you are running multiple SQLX_Y
 #
 
-##### List of Input/Output Options
+#### List of Input/Output Options
 Case-insensitive
 
 ##### beguid
