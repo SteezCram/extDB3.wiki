@@ -1,0 +1,20 @@
+- Windows users will need to copy tbbmalloc.dll to /path/to/arma3server/
+- Edit your arma3 launch parameters add @extDB3 or @extDB3_Debug to your mod line. i.e -servermod=@extDB3
+- Edit @extDB3/extdb3-conf.ini and edit your settings etc...
+
+### Windows Requirement
+
+Visual Studio C++ Redistributable 2015 32bit + 64bit version
+https://www.microsoft.com/en-us/download/details.aspx?id=48145
+
+### Linux Requirement
+
+Requirements Glibc Version 2.17+ Centos7+ / Debian 8+ / Ubuntu 14.10+
+
+Deb Package System
+
+`apt-get install libtbb2:i386`
+
+RPM Package System
+
+`yum install tbb.i686`
