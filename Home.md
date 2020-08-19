@@ -9,30 +9,30 @@ Home
 Installation
 
 ### Advanced Info
-extDB3 - General
-extDB3 - System
+- extDB3 - General
+- extDB3 - System
 
 ### Protocol Info
-extDB3 - LOG
-extDB3 - SQL
-extDB3 - SQL_CUSTOM
+- extDB3 - LOG
+- extDB3 - SQL
+- extDB3 - SQL_CUSTOM
 
 ### File Formats
-extDB3 - extdb3_conf.ini
-extDB3 - sql_custom.ini
+- extDB3 - extdb3_conf.ini
+- extDB3 - sql_custom.ini
 
 ### Other
-extDB3 - MySQL Date Time Types
-extDB3 - SQF
-extDB3 - Tips
+- extDB3 - MySQL Date Time Types
+- extDB3 - SQF
+- extDB3 - Tips
 
 ### Troubleshooting
-Known Issues
-Troubleshooting
+- Known Issues
+- Troubleshooting
 
 ### Changes from extDB2
-Changes from extDB2
+- Changes from extDB2
 
 ### Changes to tbbmalloc
-Changes to tbbmalloc
+- Changes to tbbmalloc
 
