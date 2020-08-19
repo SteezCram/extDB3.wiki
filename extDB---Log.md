@@ -3,7 +3,7 @@
 Just a simple LOGGING Protocol.
 #
 
-###Example
+### Example
 
 Adding LOG Protocol + naming it LOG
 ```
