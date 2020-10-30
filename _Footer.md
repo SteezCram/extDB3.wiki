@@ -1,3 +1,3 @@
 Torndeco is the ONLY creator of extDB3.
 
-This repository is only for archiving this project before the files are deleted!
+This repository is only for archiving and maintain this project.
