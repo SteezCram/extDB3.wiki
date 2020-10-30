@@ -4,8 +4,8 @@
 
 ### Windows Requirement
 
-Visual Studio C++ Redistributable 2015 32bit + 64bit version
-https://www.microsoft.com/en-us/download/details.aspx?id=48145
+Visual Studio C++ Redistributable 2019 32bit + 64bit version
+https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads
 
 ### Linux Requirement
 
