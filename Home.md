@@ -6,6 +6,7 @@ Don't hesite to make an issue if something is wrong 😉
 
 ### Contents
 [Installation](https://github.com/SteezCram/extDB3/wiki/Instalation)
+[Build it from source](https://github.com/SteezCram/extDB3/wiki/Building-it-from-source)
 
 ### Advanced Info
 - [extDB3 - General](https://github.com/SteezCram/extDB3/wiki/extDB3---General)
