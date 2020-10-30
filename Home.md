@@ -5,8 +5,7 @@ Don't hesite to make an issue if something is wrong 😉
 # Summary
 
 ### Contents
-Home
-Installation
+[Installation](https://github.com/SteezCram/extDB3/wiki/Instalation)
 
 ### Advanced Info
 - [extDB3 - General](https://github.com/SteezCram/extDB3/wiki/extDB3---General)
