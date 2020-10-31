@@ -13,10 +13,8 @@ Requirements Glibc Version 2.17+ Centos7+ / Debian 8+ / Ubuntu 14.10+
 
 Deb Package System
 
-`apt-get install libtbb2:i386`
-`apt-get install libtbb2:amd64`
+`apt-get install libtbb2:i386` and `apt-get install libtbb2`
 
 RPM Package System
 
-`yum install tbb.i686`
-`yum install tbb.amd64`
+`yum install tbb.i686` and `yum install tbb`
