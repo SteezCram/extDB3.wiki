@@ -7,7 +7,7 @@ Extract the libs.7z archive. After that, you need to edit the project and change
 - VC++ repository > library directories
 - C++ > General > Other include directories 
 
-You need to replace `` by the path of the libs folder.
+You need to replace `C:\Users\tcroi\source\c++\` by the path of the libs folder.
 
 Now you can build the Release, if everything is fine you should see `extDB3_x64.dll` in the directory: `<your path to your build folder>\extDB3\x64\Release`.
 If you build the Debug, you can find it in the directory: `<your path to your build folder>\extDB3\x64\Debug`.
