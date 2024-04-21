@@ -13,7 +13,7 @@ Requirements Glibc Version 2.17+ Centos7+ / Debian 8+ / Ubuntu 14.10+
 
 Deb Package System
 
-`apt-get install libtbb2:i386` and `apt-get install libtbb2`
+`apt-get install libtbb2:i386` and `apt-get install libtbbmalloc2 `
 
 RPM Package System
 
